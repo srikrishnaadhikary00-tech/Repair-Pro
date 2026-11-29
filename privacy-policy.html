@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repair Pro — Privacy Policy &amp; Data Safety</title>
+  <style>
+    :root {
+      --bg: #050D1C;
+      --surface: #09182E;
+      --surface-alt: #0E2340;
+      --blue: #009DFF;
+      --cyan: #00D9F5;
+      --green: #00C980;
+      --text: #F2F7FF;
+      --muted: #A9C2DA;
+      --border: rgba(0, 217, 245, 0.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: radial-gradient(circle at top left, rgba(0, 157, 255, 0.16), transparent 40%),
+                  radial-gradient(circle at top right, rgba(0, 217, 245, 0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: linear-gradient(160deg, rgba(14, 35, 64, 0.88), rgba(9, 24, 46, 0.94));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-weight: 800;
+      font-size: 20px;
+    }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 201, 128, 0.15);
+      border: 1px solid rgba(0, 201, 128, 0.45);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    h1 { margin: 6px 0 8px; font-size: 28px; color: #FFFFFF; }
+    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--cyan); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    .meta { font-size: 13px; color: var(--blue); margin-bottom: 18px; }
+    .card {
+      background: rgba(5, 13, 28, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 16px;
+      margin: 16px 0;
+    }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">
+      <span>Repair <span style="color: var(--cyan);">Pro</span></span>
+      <span class="badge">Privacy &amp; Data Safety</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: November 29, 2026 &bull; Package: <code>com.aistudio.repairpro.kxmvqz</code></div>
+
+    <p>
+      Repair Pro ("we", "our", or "us") provides appliance repair diagnostics, verified technician discovery,
+      community Q&amp;A, PDF manuals, optional AI repair assistance, and technician billing tools for Android.
+      This Privacy Policy explains what data we collect, why we collect it, and how you control or delete your data.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Account &amp; Profile Information:</strong> When you sign in with Google via Firebase Authentication, we store your Firebase UID, display name, email address, and optional profile photo. You may optionally add your mobile number, business name, business address, UPI ID, personal UPI QR image, and GST details (GSTIN, state) for customer invoicing.</li>
+      <li><strong>Technician Directory &amp; Verification Data:</strong> If you apply as a verified technician, we collect your service categories, experience, location details, profile photo, and verification document strictly for Admin review.</li>
+      <li><strong>User Content &amp; Reviews:</strong> Community posts, attached appliance photos, customer reviews/ratings of technicians, and error code problem reports.</li>
+      <li><strong>Customer Billing &amp; Invoices:</strong> Invoices, customer contact numbers, and payment references you enter are stored locally on your device (Room SQLite) and synced privately to your account in Supabase so only you can access them.</li>
+      <li><strong>Referrals &amp; Wallet Payouts:</strong> Referral codes, referral claim history, INR wallet ledger entries, and UPI ID snapshots provided when you submit a manual UPI withdrawal request.</li>
+      <li><strong>Push Notification Tokens:</strong> Firebase Cloud Messaging (FCM) device tokens to deliver announcements, community updates, verification status, and withdrawal payout alerts.</li>
+    </ul>
+
+    <h2>2. Camera, Photos &amp; Zero-Permission Media Selection</h2>
+    <ul>
+      <li><strong>Camera Permission (Optional):</strong> Requested at runtime only when you choose to scan an appliance error code using on-device OCR, take a profile photo, or capture your personal UPI QR image.</li>
+      <li><strong>Gallery Selection:</strong> Repair Pro uses the Android system Photo Picker (<code>PickVisualMedia</code>) and never requests broad storage permissions (<code>READ_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>READ_MEDIA_VIDEO</code>).</li>
+    </ul>
+
+    <h2>3. UPI Payments &amp; Financial Disclosures</h2>
+    <p>
+      Repair Pro generates local UPI QR codes (<code>upi://pay?...</code>) and opens your installed UPI app directly using your configured UPI ID. Repair Pro does not collect card details, bank passwords, or process payments as a payment gateway. Manual referral withdrawal payouts are reviewed and transferred directly by the Admin to your submitted UPI ID.
+    </p>
+
+    <h2>4. Third-Party Services &amp; Data Security</h2>
+    <ul>
+      <li><strong>Firebase Authentication &amp; Cloud Messaging (Google LLC):</strong> Used exclusively for Google Sign-In session verification and push notifications.</li>
+      <li><strong>Supabase &amp; Configured Cloud Hosting:</strong> Used for encrypted HTTPS database and media storage with Row-Level Security (RLS) policies.</li>
+      <li><strong>AI Repair Assistant (Optional):</strong> Only the appliance/error details you submit are processed when you actively use AI diagnostics. API credentials remain strictly server-side.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Account Deletion</h2>
+    <p>
+      You can delete your account data directly inside the app via <strong>More &rarr; Delete Account</strong> or follow the steps on our
+      <a href="account-deletion.html">Account &amp; Data Deletion page</a>.
+    </p>
+    <div class="card">
+      <strong>Support &amp; Privacy Contact:</strong><br />
+      Email: <a href="mailto:srikrishnaadhikaryofficial@gmail.com">srikrishnaadhikaryofficial@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>
