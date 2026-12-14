@@ -135,7 +135,7 @@ jobs:
               raise SystemExit("Android app Gradle file missing")
           content = file.read_text()
           kotlin = file.suffix == ".kts"
-          updated, c = re.subn(r'\bversionCode\s*(?:=\s*)?\d+', f"versionCode = {code}" if kotlin else f"versionCode {code}", content, count=1)
+          updated, c = re.subn(r'(?m)^([ \t]*)versionCode[ \t]*(?:=[ \t]*)?[^\r\n]+$', lambda m: m.group(1) + (f"versionCode = {code}" if kotlin else f"versionCode {code}"), content, count=1)
           updated, n = re.subn(r'\bversionName\s*(?:=\s*)?["\'][^"\']*["\']', f'versionName = "{version}"' if kotlin else f'versionName "{version}"', updated, count=1)
           if not (c and n):
               raise SystemExit("Cannot update version fields")
